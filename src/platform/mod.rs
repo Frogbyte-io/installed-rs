@@ -2,8 +2,12 @@
 #[path = "macos.rs"]
 mod platform_app;
 
+#[cfg(target_os = "linux")]
+#[path = "linux.rs"]
+mod platform_app;
+
 #[cfg(target_os = "windows")]
 #[path = "windows.rs"]
 mod platform_app;
 
-pub use platform_app::App;
+pub(crate) use platform_app::list;

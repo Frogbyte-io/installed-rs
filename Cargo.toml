@@ -1,10 +1,10 @@
 [package]
 name = "installed"
-description = "List installed software on Windows and macOS"
-version = "0.1.0"
+description = "List installed desktop applications on Windows, macOS, and Linux"
+version = "0.2.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/lyricwulf/installed-rs"
+repository = "https://github.com/Frogbyte-io/installed-rs"
 authors = ["Lyric Hu <lyricwulf@gmail.com>"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
